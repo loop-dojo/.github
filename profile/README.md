@@ -14,8 +14,8 @@ Musterlösungen sind privat und werden im Training geteilt.
 
 ## Themen
 
+- **Loop Engineering:** Feedback-Schleifen aus Spezifikation, Tests und Review bauen, in denen KI-Agenten verlässlich arbeiten, inklusive **Spec Driven Development**
 - **Agentic Development:** mit KI-Coding-Agenten strukturiert und nachvollziehbar entwickeln
-- **Spec Driven Development:** von der Spezifikation über Tests zum Code
 - **Testen mit KI:** Tests, die Fehler wirklich finden
 - **Refactoring mit KI:** Legacy Code schrittweise und abgesichert verbessern
 
