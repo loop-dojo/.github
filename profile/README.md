@@ -1,19 +1,19 @@
 # loop dojo
 
-Hands-on trainings on **Clean Code and AI-assisted software development**.
+Praxisnahe Trainings zu **Clean Code und KI-gestützter Softwareentwicklung**.
 
-loop dojo builds on the principles of Clean Code Development (TDD, IOSP, IODA, code review, CI/CD) and shows how they lead to better results with AI coding agents, while also saving tokens.
+loop dojo baut auf den Prinzipien der Clean Code Developer Initiative auf (TDD, IOSP, IODA, Code Review, CI/CD) und zeigt, wie sie zu besseren Ergebnissen mit KI-Coding-Agenten führen und dabei Tokens sparen.
 
-## What you find here
+## Was du hier findest
 
-- **Katas and exercise repositories** for the trainings
-- **Templates**, for example reusable skills and agent instructions
-- **Starter code** for working on legacy code with AI support
+- **Katas und Übungsrepos** für die Trainings
+- **Vorlagen**, zum Beispiel wiederverwendbare Skills und Agenten-Anweisungen
+- **Ausgangscode** für die Arbeit an Legacy Code mit KI-Unterstützung
 
-Sample solutions are kept private and shared during the trainings.
+Musterlösungen sind privat und werden im Training geteilt.
 
 ## Trainings
 
-Our flagship workshop: **AI-assisted refactoring of legacy code**.
+Unser Leitworkshop: **KI-gestütztes Refactoring von Legacy Code**.
 
-More at [loopdojo.de](https://loopdojo.de).
+Mehr unter [loopdojo.de](https://loopdojo.de).
