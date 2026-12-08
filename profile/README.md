@@ -12,8 +12,11 @@ loop dojo baut auf den Prinzipien der [Clean Code Developer Initiative](https://
 
 Musterlösungen sind privat und werden im Training geteilt.
 
-## Trainings
+## Themen
 
-Unser Leitworkshop: **KI-gestütztes Refactoring von Legacy Code**.
+- **Agentic Development:** mit KI-Coding-Agenten strukturiert und nachvollziehbar entwickeln
+- **Spec Driven Development:** von der Spezifikation über Tests zum Code
+- **Testen mit KI:** Tests, die Fehler wirklich finden
+- **Refactoring mit KI:** Legacy Code schrittweise und abgesichert verbessern
 
 Mehr unter [loopdojo.de](https://loopdojo.de).
